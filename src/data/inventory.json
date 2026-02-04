@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nombre": "Smart Dog Collar Pro",
+        "categoria": "Salud",
+        "precio": 85.00,
+        "stock": 12,
+        "imagen": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=600",
+        "descripcion": "Monitorea la actividad y salud de tu perro en tiempo real con GPS integrado."
+    },
+    {
+        "id": 2,
+        "nombre": "PetTech Interactive Ball",
+        "categoria": "Juguetes",
+        "precio": 25.50,
+        "stock": 45,
+        "imagen": "https://images.unsplash.com/photo-1576201836106-c121111d67c2?auto=format&fit=crop&q=80&w=600",
+        "descripcion": "Pelota inteligente que se mueve sola para mantener a tu mascota activa y feliz."
+    },
+    {
+        "id": 3,
+        "nombre": "Premium Nutri-Balance Gatos",
+        "categoria": "Alimentos",
+        "precio": 45.00,
+        "stock": 20,
+        "imagen": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&q=80&w=600",
+        "descripcion": "Alimento balanceado con probióticos y omegas para gatos exigentes."
+    },
+    {
+        "id": 4,
+        "nombre": "Fuente de Agua inteligente",
+        "categoria": "Salud",
+        "precio": 55.00,
+        "stock": 8,
+        "imagen": "https://images.unsplash.com/photo-1629898569904-6db35649931d?auto=format&fit=crop&q=80&w=600",
+        "descripcion": "Agua siempre fresca y purificada para tu mascota con sensor de movimiento."
+    }
+]

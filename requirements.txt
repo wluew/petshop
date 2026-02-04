@@ -1,0 +1,5 @@
+fastapi
+groq
+pydantic
+requests
+python-dotenv
